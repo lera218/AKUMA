@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Купити товар — AKUMA</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Alfa+Slab+One&display=swap');
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="top-bar">
+      <span class="top-bar-text" id="promo-ticker">
+        при замовленні від 2000 грн безкоштовна доставка
+      </span>
+    </div>
+
+    <header class="header">
+      <div class="header-icons-left">
+        <button type="button" class="icon-btn cart-header-btn" id="open-cart-btn" title="Кошик">
+          🛒 <span class="cart-badge" id="cart-count">0</span>
+        </button>
+        <button type="button" class="icon-btn fav-header-btn" id="open-fav-btn" title="Вподобайки">
+          🤍 <span class="fav-badge" id="fav-count">0</span>
+        </button>
+      </div>
+
+      <div class="logo-container">
+        <a href="#home">
+          <h1 class="logo-title">AKUMA</h1>
+        </a>
+        <p class="logo-subtitle">Створи свій унікальний образ</p>
+      </div>
+
+      <div class="header-icons-right">
+        <button type="button" class="icon-btn" id="menu-toggle" title="Меню" aria-expanded="false">☰</button>
+      </div>
+    </header>
+
+    <ul class="nav-bar">
+      <li><a href="#hats">ШАПКИ</a></li>
+      <li><a href="#coats">КУРТКИ</a></li>
+      <li><a href="#hoodies">ХУДІ</a></li>
+      <li><a href="#longsleevs">ЛОНГСЛІВИ</a></li>
+      <li><a href="#tshorts">ФУТБОЛКИ</a></li>
+      <li><a href="#trousers">ШТАНИ</a></li>
+      <li><a href="#shorts">ШОРТИ</a></li>
+      <li><a href="#boots">ВЗУТТЯ</a></li>
+      <li><a href="#accessories">АКСЕСУАРИ</a></li>
+      <li><a href="#bags">СУМКИ</a></li>
+    </ul>
+
+    <div class="side-menu-panel" id="dropdown-menu">
+      <button type="button" class="side-menu-close" id="close-menu" title="Закрити">✕</button>
+      <nav class="side-menu-list">
+        <a href="#contacts">Контакти</a>
+        <a href="#returns">Повернення</a>
+        <a href="#payment">Оплата</a>
+        <a href="#about">Про нас</a>
+      </nav>
+    </div>
+
+    <main class="pdp-main">
+      <div class="pdp-top-bar">
+        <a href="javascript:history.back()" class="pdp-back-btn">← Назад</a>
+        <span class="pdp-cat-tag" id="pdp-cat">КАТЕГОРІЯ</span>
+      </div>
+
+      <section class="pdp-card-box">
+        <div class="pdp-photo-wrap">
+          <img src="" alt="" id="pdp-img">
+          <button type="button" class="pdp-fav-heart" id="pdp-fav" title="В обране">♡</button>
+        </div>
+
+        <div class="pdp-info-col">
+          <h2 class="pdp-title" id="pdp-name">Назва товару</h2>
+          <div class="pdp-price" id="pdp-price">0,00 ₴</div>
+
+          <div>
+            <div class="pdp-size-row-top">
+              <span class="pdp-label">Розмір: <strong id="pdp-size-val">не обрано</strong></span>
+              <button type="button" class="pdp-size-guide-btn" id="open-size-guide-btn">Розмірна сітка</button>
+            </div>
+            <div class="pdp-sizes" id="pdp-sizes"></div>
+            <div class="pdp-warn" id="pdp-warn"></div>
+          </div>
+
+          <div class="pdp-buy-row">
+            <div class="pdp-qty">
+              <button type="button" id="qty-minus">−</button>
+              <span id="qty-num">1</span>
+              <button type="button" id="qty-plus">+</button>
+            </div>
+            <button type="button" class="pdp-buy-btn" id="buy-btn">Купити / В кошик</button>
+          </div>
+
+          <div class="pdp-details-box">
+            <details open>
+              <summary>Опис та деталі</summary>
+              <div id="pdp-desc" class="pdp-rich-desc"></div>
+            </details>
+            <details>
+              <summary>Доставка та оплата</summary>
+              <p>
+                Відправляємо замовлення по Україні (Нова пошта, Укрпошта, Meest ПОШТА), доступна оплата карткою або при отриманні, а при замовленні від 2000 грн діє безкоштовна доставка.
+              </p>
+              <a href="../nav.Оплата/index.html" class="pdp-page-link">Перейти на сторінку «Оплата» →</a>
+            </details>
+            <details>
+              <summary>Обмін та повернення</summary>
+              <p>
+                Ви можете обміняти або повернути товар протягом 14 днів за умови збереження бирок, упаковки та первісного вигляду речі.
+              </p>
+              <a href="../nav.Повернення/index.html" class="pdp-page-link">Перейти на сторінку «Повернення» →</a>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="pdp-similar">
+        <h3 class="pdp-similar-title">Схожі товари</h3>
+        <div class="pdp-similar-grid" id="pdp-similar-grid"></div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-top">
+        <div class="footer-logo">AKUMA</div>
+      </div>
+      <div class="footer-bottom">
+        <div class="footer-col">
+          <h4>Соціальні мережі</h4>
+          <p>тік ток<br>інстаграм</p>
+        </div>
+        <div class="footer-col">
+          <h4>Телефон</h4>
+          <p>+ 380 98 123 45 67</p>
+        </div>
+        <div class="footer-col">
+          <h4>E-mail</h4>
+          <p>akumaonline@gmail.com</p>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Розмірна сітка -->
+  <div class="size-guide-backdrop" id="size-guide-backdrop" hidden></div>
+  <div class="size-guide-modal" id="size-guide-modal" hidden role="dialog" aria-modal="true" aria-labelledby="size-guide-title">
+    <div class="size-guide-card">
+      <div class="size-guide-header">
+        <h3 id="size-guide-title">Розмірна сітка</h3>
+        <button type="button" class="size-guide-close" id="close-size-guide-btn" aria-label="Закрити розмірну сітку">✕</button>
+      </div>
+      <div id="size-guide-body" class="size-guide-body"></div>
+    </div>
+  </div>
+
+  <!-- Кошик -->
+  <div class="cart-backdrop" id="cart-backdrop"></div>
+  <aside class="cart-drawer" id="cart-drawer">
+    <div class="cart-drawer-header">
+      <h2 class="cart-title">Кошик</h2>
+      <button type="button" class="cart-close-btn" id="close-cart-btn">✕</button>
+    </div>
+    <div class="cart-shipping-bar" id="cart-shipping-info">
+      До безкоштовної доставки від 2000 грн залишилось 2000 грн
+    </div>
+    <div class="cart-items" id="cart-items"></div>
+    <div class="cart-drawer-footer">
+      <div class="cart-total-row">
+        <span>Разом:</span>
+        <strong id="cart-total-price">0,00 UAH</strong>
+      </div>
+      <button type="button" class="cart-checkout-btn" id="checkout-btn">Оформити замовлення</button>
+      <form class="checkout-form" id="checkout-form" hidden>
+        <div class="checkout-field">
+          <label for="order-name">Ім’я та прізвище *</label>
+          <input type="text" id="order-name" name="name" required placeholder="Олена Коваль">
+        </div>
+        <div class="checkout-field">
+          <label for="order-phone">Телефон *</label>
+          <input type="tel" id="order-phone" name="phone" required placeholder="+380 99 123 45 67">
+        </div>
+        <div class="checkout-field">
+          <label for="order-post">Служба доставки *</label>
+          <select id="order-post" name="post" required>
+            <option value="Нова пошта">Нова пошта</option>
+            <option value="Укрпошта">Укрпошта</option>
+            <option value="Meest ПОШТА">Meest ПОШТА</option>
+          </select>
+        </div>
+        <div class="checkout-field">
+          <label for="order-delivery">Місто та відділення *</label>
+          <input type="text" id="order-delivery" name="delivery" required placeholder="м. Дніпро, відділення №12">
+        </div>
+        <div class="checkout-field">
+          <label for="order-payment">Спосіб оплати *</label>
+          <select id="order-payment" name="payment" required>
+            <option value="При отриманні (накладений платіж)">При отриманні (накладений платіж)</option>
+            <option value="Оплата карткою онлайн">Оплата карткою онлайн</option>
+          </select>
+        </div>
+        <div class="checkout-field">
+          <label for="order-note">Коментар</label>
+          <input type="text" id="order-note" name="note" placeholder="Побажання до замовлення">
+        </div>
+        <div class="checkout-actions">
+          <button type="submit" class="cart-checkout-btn">Підтвердити замовлення</button>
+          <button type="button" class="cart-clear-btn" id="cancel-checkout-btn">Назад</button>
+        </div>
+      </form>
+      <button type="button" class="cart-clear-btn" id="clear-cart-btn">Очистити кошик</button>
+      <p class="cart-status" id="cart-status"></p>
+    </div>
+  </aside>
+
+  <!-- Обране -->
+  <div class="fav-backdrop" id="fav-backdrop"></div>
+  <aside class="fav-drawer" id="fav-drawer">
+    <div class="fav-drawer-header">
+      <h2 class="fav-title">Обране</h2>
+      <button type="button" class="fav-close-btn" id="close-fav-btn">✕</button>
+    </div>
+    <div class="fav-items" id="fav-items"></div>
+    <div class="fav-drawer-footer">
+      <button type="button" class="fav-to-cart-all-btn" id="fav-move-all-btn">Перенести все в кошик</button>
+      <button type="button" class="fav-clear-btn" id="clear-fav-btn">Очистити обране</button>
+    </div>
+  </aside>
+
+  <div class="cart-toast" id="cart-toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>

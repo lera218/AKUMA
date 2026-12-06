@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AKUMA — Інтернет-магазин підліткового одягу</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Alfa+Slab+One&display=swap');
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="top-bar">
+      <span class="top-bar-text" id="promo-ticker">
+        при замовленні від 2000 грн безкоштовна доставка
+      </span>
+    </div>
+
+    <header class="header">
+      <div class="header-icons-left">
+        <button type="button" class="icon-btn cart-header-btn" id="open-cart-btn" title="Кошик" aria-label="Відкрити кошик">
+          🛒 <span class="cart-badge" id="cart-count">0</span>
+        </button>
+        <button type="button" class="icon-btn fav-header-btn" id="open-fav-btn" title="Вподобайки" aria-label="Відкрити вподобайки">
+          🤍 <span class="fav-badge" id="fav-count">0</span>
+        </button>
+      </div>
+
+      <div class="logo-container">
+        <a href="#home">
+          <h1 class="logo-title">AKUMA</h1>
+        </a>
+        <p class="logo-subtitle">Створи свій унікальний образ</p>
+      </div>
+
+      <div class="header-icons-right">
+        <button type="button" class="icon-btn" id="menu-toggle" title="Меню" aria-expanded="false">☰</button>
+      </div>
+    </header>
+
+    <ul class="nav-bar">
+      <li><a href="#hats">ШАПКИ</a></li>
+      <li><a href="#coats">КУРТКИ</a></li>
+      <li><a href="#hoodies">ХУДІ</a></li>
+      <li><a href="#longsleevs">ЛОНГСЛІВИ</a></li>
+      <li><a href="#tshorts">ФУТБОЛКИ</a></li>
+      <li><a href="#trousers">ШТАНИ</a></li>
+      <li><a href="#shorts">ШОРТИ</a></li>
+      <li><a href="#boots">ВЗУТТЯ</a></li>
+      <li><a href="#accessories">АКСЕСУАРИ</a></li>
+      <li><a href="#bags">СУМКИ</a></li>
+    </ul>
+
+    <div class="side-menu-panel" id="dropdown-menu">
+      <button type="button" class="side-menu-close" id="close-menu" title="Закрити">✕</button>
+      <nav class="side-menu-list">
+        <a href="#contacts">Контакти</a>
+        <a href="#returns">Повернення</a>
+        <a href="#payment">Оплата</a>
+        <a href="#about">Про нас</a>
+      </nav>
+    </div>
+
+    <section class="products-cards">
+      <div class="product-card">
+        <div class="product-image-box">
+          <img src="https://i.pinimg.com/1200x/2b/58/bf/2b58bf95c25ae9ae3e388553e8225aeb.jpg" alt="Кросівки Vans">
+          <button type="button" class="add-to-favorite">♡</button>
+        </div>
+        <div class="product-info">
+          <div class="product-name">Кросівки Vans</div>
+          <div class="product-price">1300,00 UAH</div>
+        </div>
+        <button type="button" class="add-to-basket">🛒</button>
+      </div>
+
+      <div class="product-card">
+        <div class="product-image-box">
+          <img src="https://i.pinimg.com/736x/a5/e9/0e/a5e90e3b2d5829889a6da9c354b05e52.jpg" alt="Кросівки Campus">
+          <button type="button" class="add-to-favorite">♡</button>
+        </div>
+        <div class="product-info">
+          <div class="product-name">Кросівки Campus</div>
+          <div class="product-price">1450,00 UAH</div>
+        </div>
+        <button type="button" class="add-to-basket">🛒</button>
+      </div>
+
+      <div class="product-card">
+        <div class="product-image-box">
+          <img src="https://i.pinimg.com/736x/ac/70/57/ac7057c9dc37ec16dac4ff56c226f210.jpg" alt="Кросівки Angel">
+          <button type="button" class="add-to-favorite">♡</button>
+        </div>
+        <div class="product-info">
+          <div class="product-name">Кросівки Angel</div>
+          <div class="product-price">1650,00 UAH</div>
+        </div>
+        <button type="button" class="add-to-basket">🛒</button>
+      </div>
+
+      <div class="product-card">
+        <div class="product-image-box">
+          <img src="https://i.pinimg.com/736x/f0/b2/c4/f0b2c45ff2e70c8a32aaacb9ea9b737f.jpg" alt="Ботинки Moto Buckles">
+          <button type="button" class="add-to-favorite">♡</button>
+        </div>
+        <div class="product-info">
+          <div class="product-name">Ботинки Moto Buckles</div>
+          <div class="product-price">1750,00 UAH</div>
+        </div>
+        <button type="button" class="add-to-basket">🛒</button>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-top">
+        <div class="footer-logo">AKUMA</div>
+      </div>
+      <div class="footer-bottom">
+        <div class="footer-col">
+          <h4>Соціальні мережі</h4>
+          <p>тік ток<br>інстаграм</p>
+        </div>
+        <div class="footer-col">
+          <h4>Телефон</h4>
+          <p>+ 380 98 123 45 67</p>
+        </div>
+        <div class="footer-col">
+          <h4>E-mail</h4>
+          <p>akumaonline@gmail.com</p>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <div class="cart-backdrop" id="cart-backdrop"></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Кошик покупок">
+    <div class="cart-drawer-header">
+      <h2 class="cart-title">КОШИК</h2>
+      <button type="button" class="cart-close-btn" id="close-cart-btn" title="Закрити">✕</button>
+    </div>
+
+    <div class="cart-shipping-bar" id="cart-shipping-info">
+      До безкоштовної доставки від 2000 грн залишилось 2000 грн
+    </div>
+
+    <div class="cart-items" id="cart-items"></div>
+
+    <div class="cart-drawer-footer">
+      <div class="cart-total-row">
+        <span>Разом:</span>
+        <strong id="cart-total-price">0,00 UAH</strong>
+      </div>
+
+      <button type="button" class="cart-checkout-btn" id="checkout-btn">Оформити замовлення</button>
+
+      <form class="checkout-form" id="checkout-form" hidden>
+        <div class="checkout-field">
+          <label for="order-name">Ім’я та прізвище *</label>
+          <input type="text" id="order-name" name="name" placeholder="Наприклад, Олена Коваль" required>
+        </div>
+
+        <div class="checkout-field">
+          <label for="order-phone">Телефон *</label>
+          <input type="tel" id="order-phone" name="phone" placeholder="+380 99 123 45 67" required>
+        </div>
+
+        <div class="checkout-field">
+          <label for="order-post">Служба доставки *</label>
+          <select id="order-post" name="post" required>
+            <option value="Нова пошта">Нова пошта</option>
+            <option value="Укрпошта">Укрпошта</option>
+            <option value="Meest ПОШТА">Meest ПОШТА</option>
+          </select>
+        </div>
+
+        <div class="checkout-field">
+          <label for="order-delivery">Місто та номер відділення / поштомату *</label>
+          <input type="text" id="order-delivery" name="delivery" placeholder="м. Дніпро, відділення №12" required>
+        </div>
+
+        <div class="checkout-field">
+          <label for="order-payment">Спосіб оплати *</label>
+          <select id="order-payment" name="payment" required>
+            <option value="При отриманні (накладений платіж)">При отриманні (накладений платіж)</option>
+            <option value="Оплата карткою онлайн">Оплата карткою онлайн</option>
+          </select>
+        </div>
+
+        <div class="checkout-field">
+          <label for="order-note">Коментар до замовлення</label>
+          <input type="text" id="order-note" name="note" placeholder="Розмір, колір або побажання">
+        </div>
+
+        <div class="checkout-actions">
+          <button type="submit" class="cart-checkout-btn">Підтвердити замовлення</button>
+          <button type="button" class="cart-clear-btn" id="cancel-checkout-btn">Назад</button>
+        </div>
+      </form>
+
+      <button type="button" class="cart-clear-btn" id="clear-cart-btn">Очистити кошик</button>
+      <p class="cart-status" id="cart-status"></p>
+    </div>
+  </aside>
+
+  <div class="cart-toast" id="cart-toast"></div>
+
+  <div class="fav-backdrop" id="fav-backdrop"></div>
+  <aside class="fav-drawer" id="fav-drawer" aria-label="Список вподобайок">
+    <div class="fav-drawer-header">
+      <h2 class="fav-title">ОБРАНЕ</h2>
+      <button type="button" class="fav-close-btn" id="close-fav-btn" title="Закрити">✕</button>
+    </div>
+
+    <div class="fav-items" id="fav-items"></div>
+
+    <div class="fav-drawer-footer">
+      <button type="button" class="fav-to-cart-all-btn" id="fav-move-all-btn">Перенести все в кошик</button>
+      <button type="button" class="fav-clear-btn" id="clear-fav-btn">Очистити обране</button>
+    </div>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>
